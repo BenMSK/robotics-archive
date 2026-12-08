@@ -1,0 +1,35 @@
+{
+  "id": "osm-drift-correction",
+  "title": "Odometer-Agnostic Drift Correction Using OpenStreetMap Lane Geometry",
+  "authors": [
+    "Joaquin Caballero",
+    "Emilio Garcia-Fidalgo",
+    "Alberto Ortiz",
+    "Jarno Ralli"
+  ],
+  "venue": "RA-L 2026",
+  "year": 2026,
+  "track": "2026",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "AutonomousDriving",
+    "RobustSLAM",
+    "LiDAR",
+    "VisualSLAM"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2609.10336",
+    "pdf": "https://arxiv.org/pdf/2609.10336",
+    "code": "https://github.com/Joaquinecc/icp_trajectory_alignment_osm",
+    "project": "",
+    "official": "https://doi.org/10.1109/LRA.2026.11675828"
+  },
+  "tldr": {
+    "en": "Corrects drift of any odometry by aligning recent poses to OpenStreetMap lane centerlines with 2D trimmed ICP; KISS-ICP on KITTI: 3.74 m → 1.39 m.",
+    "ko": "최근 trajectory 구간을 OpenStreetMap 차선 중심선에 2D trimmed ICP로 맞춰 어떤 odometry든 drift를 보정합니다. KITTI에서 KISS-ICP 오차가 3.74 m에서 1.39 m로 줄어듭니다."
+  },
+  "abstract": "Despite significant progress in odometry estimation, long-term drift remains a fundamental limitation of incremental pose integration, especially in large-scale or loop-free environments. Existing map-assisted methods can reduce drift, but often depend on dense maps, sensor-specific processing, or complex matching pipelines. We propose a lightweight open-source, odometry-agnostic correction method that aligns short trajectory segments to OpenStreetMap (OSM) lane centerlines. By formulating drift correction as a direct alignment between recent odometry and sparse lane geometry, the method enables efficient online operation without dense priors or expensive preprocessing. Experiments with LiDAR and visual odometry backends demonstrate consistent improvements, with particularly strong gains under severe drift.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "model-based-model-free-diffusion",
+  "title": "Joint Model-based Model-free Diffusion for Planning with Constraints",
+  "authors": [
+    "Wonsuhk Jung",
+    "Utkarsh A. Mishra",
+    "Nadun Ranawaka Arachchige",
+    "Yongxin Chen",
+    "Danfei Xu",
+    "Shreyas Kousik"
+  ],
+  "venue": "CoRL 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Diffusion",
+    "Safety",
+    "MotionPlanning",
+    "TrajectoryOptimization",
+    "Manipulation"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2509.08775",
+    "pdf": "https://arxiv.org/pdf/2509.08775",
+    "code": "",
+    "project": "https://jm2d-corl25.github.io/",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Denoises a diffusion plan and its safety backup together, weighting look-ahead samples by compatibility: same safety, fewer filter overrides (0.24 vs 0.52).",
+    "ko": "Diffusion plan과 safety filter의 backup을 함께 denoising하고, 미리 끝까지 denoising해 본 후보를 호환성으로 가중합니다. 안전은 유지하면서 filter 개입 비율이 0.52에서 0.24로 줄었습니다."
+  },
+  "abstract": "Model-free diffusion planners have shown great promise for robot motion planning, but practical robotic systems often require combining them with model-based optimization modules to enforce constraints, such as safety. Naïvely integrating these modules presents compatibility challenges when diffusion's multi-modal outputs behave adversarially to optimization-based modules. To address this, we introduce Joint Model-based Model-free Diffusion (JM2D), a novel generative modeling framework. JM2D formulates module integration as a joint sampling problem to maximize compatibility via an interaction potential, without additional training. Using importance sampling, JM2D guides modules outputs based only on evaluations of the interaction potential, thus handling non-differentiable objectives commonly arising from non-convex optimization modules. We evaluate JM2D via application to aligning diffusion planners with safety modules on offline RL and robot manipulation. JM2D significantly improves task performance compared to conventional safety filters without sacrificing safety. Further, we show that conditional generation is a special case of JM2D and elucidate key design choices by comparing with SOTA gradient-based and projection-based diffusion planners. More details at: https://jm2d-corl25.github.io/",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "visibility-aware-rrt-star",
+  "title": "Visibility-Aware RRT* for Safety-Critical Navigation of Perception-Limited Robots in Unknown Environments",
+  "authors": [
+    "Taekyung Kim",
+    "Dimitra Panagou"
+  ],
+  "venue": "RA-L 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "MotionPlanning",
+    "SamplingBased",
+    "Safety",
+    "Nonholonomic"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2406.07728",
+    "pdf": "https://arxiv.org/pdf/2406.07728",
+    "code": "",
+    "project": "https://www.taekyung.me/visibility-rrt",
+    "official": ""
+  },
+  "tldr": {
+    "en": "RRT* that cuts any extension the robot's narrow camera could not look at in time, so a CBF tracker still dodges hidden obstacles: 0% collisions in simulation.",
+    "ko": "좁은 시야의 카메라가 제때 볼 수 없는 방향으로는 RRT* tree를 뻗지 않게 해, CBF 제어기가 지도에 없던 장애물도 피하게 합니다. 시뮬레이션 충돌률 0%."
+  },
+  "abstract": "Safe autonomous navigation in unknown environments remains a critical challenge for robots with limited sensing capabilities. While safety-critical control techniques, such as Control Barrier Functions (CBFs), have been proposed to ensure safety, their effectiveness relies on the assumption that the robot has complete knowledge of its surroundings. In reality, robots often operate with restricted field-of-view and finite sensing range, which can lead to collisions with unknown obstacles if the planner is agnostic to these limitations. To address this issue, we introduce the Visibility-Aware RRT* algorithm that combines sampling-based planning with CBFs to generate safe and efficient global reference paths in partially unknown environments. The algorithm incorporates a collision avoidance CBF and a novel visibility CBF, which guarantees that the robot remains within locally collision-free regions, enabling timely detection and avoidance of unknown obstacles. We conduct extensive experiments interfacing the path planners with two different safety-critical controllers, wherein our method outperforms all other compared baselines across both safety and efficiency aspects.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

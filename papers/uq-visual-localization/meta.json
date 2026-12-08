@@ -1,0 +1,33 @@
+{
+  "id": "uq-visual-localization",
+  "title": "Semantic and Feature Guided Uncertainty Quantification of Visual Localization for Autonomous Vehicles",
+  "authors": [
+    "Qiyuan Wu",
+    "Mark Campbell"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Uncertainty",
+    "PlaceRecognition",
+    "AutonomousDriving",
+    "Outliers"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2506.15851",
+    "pdf": "https://arxiv.org/pdf/2506.15851",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "A small net predicts a per-frame Gaussian-mixture error for image-retrieval localization from keypoint matches and semantics. Night filter error 14.2 m → 2.8 m.",
+    "ko": "Keypoint match와 semantic 정보로 image retrieval 기반 localization의 프레임별 오차를 Gaussian mixture로 예측하는 작은 network입니다. 야간 filter 오차 14.2 m → 2.8 m."
+  },
+  "abstract": "The uncertainty quantification of sensor measurements coupled with deep learning networks is crucial for many robotics systems, especially for safety-critical applications such as self-driving cars. This paper develops an uncertainty quantification approach in the context of visual localization for autonomous driving, where locations are selected based on images. Key to our approach is to learn the measurement uncertainty using light-weight sensor error model, which maps both image feature and semantic information to 2-dimensional error distribution. Our approach enables uncertainty estimation conditioned on the specific context of the matched image pair, implicitly capturing other critical, unannotated factors (e.g., city vs. highway, dynamic vs. static scenes, winter vs. summer) in a latent manner. We demonstrate the accuracy of our uncertainty prediction framework using the Ithaca365 dataset, which includes variations in lighting and weather (sunny, night, snowy). Both the uncertainty quantification of the sensor+network is evaluated, along with Bayesian localization filters using unique sensor gating method. Results show that the measurement error does not follow a Gaussian distribution with poor weather and lighting conditions, and is better predicted by our Gaussian Mixture model.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

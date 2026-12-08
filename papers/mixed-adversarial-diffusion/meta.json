@@ -1,0 +1,34 @@
+{
+  "id": "mixed-adversarial-diffusion",
+  "title": "Robust Planning for Autonomous Driving via Mixed Adversarial Diffusion Predictions",
+  "authors": [
+    "Albert Zhao",
+    "Stefano Soatto"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "AutonomousDriving",
+    "MotionPlanning",
+    "Prediction",
+    "Diffusion",
+    "Safety"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2505.12327",
+    "pdf": "https://arxiv.org/pdf/2505.12327",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Scores each candidate plan by its mean cost over 2 normal and 8 plan-targeted adversarial diffusion predictions: 86.6 CLS vs 83.5 for CVaR on nuPlan tests.",
+    "ko": "후보 plan마다 정상 예측 2개와 그 plan을 겨냥한 adversarial diffusion 예측 8개의 평균 비용으로 점수를 매깁니다. nuPlan 실험에서 CLS 86.6으로 CVaR(83.5)를 앞섭니다."
+  },
+  "abstract": "We describe a robust planning method for autonomous driving that mixes normal and adversarial agent predictions output by a diffusion model trained for motion prediction. We first train a diffusion model to learn an unbiased distribution of normal agent behaviors. We then generate a distribution of adversarial predictions by biasing the diffusion model at test time to generate predictions that are likely to collide with a candidate plan. We score plans using expected cost with respect to a mixture distribution of normal and adversarial predictions, leading to a planner that is robust against adversarial behaviors but not overly conservative when agents behave normally. Unlike current approaches, we do not use risk measures that over-weight adversarial behaviors while placing little to no weight on low-cost normal behaviors or use hard safety constraints that may not be appropriate for all driving scenarios. We show the effectiveness of our method on single-agent and multi-agent jaywalking scenarios as well as a red light violation scenario.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

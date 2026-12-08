@@ -1,0 +1,38 @@
+{
+  "id": "grafting-bidirectional",
+  "title": "Tree-Based Grafting Approach for Bidirectional Motion Planning with Local Subsets Optimization",
+  "authors": [
+    "Liding Zhang",
+    "Yao Ling",
+    "Zhenshan Bing",
+    "Fan Wu",
+    "Sami Haddadin",
+    "Alois Knoll"
+  ],
+  "venue": "RA-L 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "MotionPlanning",
+    "SamplingBased",
+    "TrajectoryOptimization",
+    "Manipulation",
+    "Benchmark"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2508.19776",
+    "pdf": "https://arxiv.org/pdf/2508.19776",
+    "code": "https://github.com/Liding-Zhang/ompl_g3t",
+    "project": "https://youtu.be/3mfCRL5SQIU",
+    "official": ""
+  },
+  "tldr": {
+    "en": "G3T* grafts a detour around a blocked joining edge instead of restarting the reverse tree, finding a first path up to 33% faster than FIT*.",
+    "ko": "G3T*는 막힌 연결 edge를 만나면 reverse tree를 다시 시작하지 않고 shared neighbor를 거쳐 우회로를 접붙여, 첫 경로를 FIT* 대비 최대 33% 빠르게 찾습니다."
+  },
+  "abstract": "Bidirectional motion planning often reduces planning time compared to its unidirectional counterparts. It requires connecting the forward and reverse search trees to form a continuous path. However, this process could fail and restart the asymmetric bidirectional search due to the limitations of lazy-reverse search. To address this challenge, we propose Greedy GuILD Grafting Trees (G3T*), a novel path planner that grafts invalid edge connections at both ends to re-establish tree-based connectivity, enabling rapid path convergence. G3T* employs a greedy approach using the minimum Lebesgue measure of guided incremental local densification (GuILD) subsets to optimize paths efficiently. Furthermore, G3T* dynamically adjusts the sampling distribution between the informed set and GuILD subsets based on historical and current cost improvements, ensuring asymptotic optimality. These features enhance the forward search's growth towards the reverse tree, achieving faster convergence and lower solution costs. Benchmark experiments across dimensions from R^2 to R^8 and real-world robotic evaluations demonstrate G3T*'s superior performance compared to existing single-query sampling-based planners. A video showcasing our experimental results is available at: https://youtu.be/3mfCRL5SQIU",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

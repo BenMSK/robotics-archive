@@ -1,0 +1,35 @@
+{
+  "id": "eqf-lio",
+  "title": "Equivariant Filter for Tightly Coupled LiDAR-Inertial Odometry",
+  "authors": [
+    "Anbo Tao",
+    "Yarong Luo",
+    "Chunxi Xia",
+    "Chi Guo",
+    "Xingxing Li"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "RobustSLAM",
+    "LiDAR",
+    "Uncertainty"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2409.06948",
+    "pdf": "https://arxiv.org/pdf/2409.06948",
+    "code": "https://github.com/Eliaul/Eq-LIO",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "First LiDAR-inertial odometry on an equivariant filter: bias and extrinsic join the symmetry group. End error 28.7 m vs 53.7 m (FAST-LIO2) after 5.1 km.",
+    "ko": "Equivariant filter를 쓴 첫 LiDAR-inertial odometry입니다. Bias와 extrinsic까지 대칭군에 넣었고, 5.1 km 주행 끝 오차가 28.7 m로 FAST-LIO2(53.7 m)보다 작습니다."
+  },
+  "abstract": "Pose estimation is a crucial problem in simultaneous localization and mapping (SLAM). However, developing a robust and consistent state estimator remains a significant challenge, as the traditional extended Kalman filter (EKF) struggles to handle the model nonlinearity, especially for inertial measurement unit (IMU) and light detection and ranging (LiDAR). To provide a consistent and efficient solution of pose estimation, we propose Eq-LIO, a robust state estimator for tightly coupled LIO systems based on an equivariant filter (EqF). Compared with the invariant Kalman filter based on the SE₂(3) group structure, the EqF uses the symmetry of the semi-direct product group to couple the system state including IMU bias, navigation state, and LiDAR extrinsic calibration state, thereby suppressing linearization error and improving the behavior of the estimator in the event of unexpected state changes. The proposed Eq-LIO owns natural consistency and higher robustness, which is theoretically proven with mathematical derivation and experimentally verified through a series of tests on both public and private datasets.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

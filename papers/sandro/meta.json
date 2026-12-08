@@ -1,0 +1,34 @@
+{
+  "id": "sandro",
+  "title": "SANDRO: a Robust Solver with a Splitting Strategy for Point Cloud Registration",
+  "authors": [
+    "Michael Adlerstein",
+    "João Carlos Virgolino Soares",
+    "Angelo Bratta",
+    "Claudio Semini"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Outliers",
+    "RobustSLAM",
+    "LiDAR"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2503.07743",
+    "pdf": "https://arxiv.org/pdf/2503.07743",
+    "code": "https://github.com/iit-DLSLab/SANDRO",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Registration solver: Geman-McClure with graduated non-convexity in IRLS, run on 4 subsets of the matches. 62% success on Redwood vs 43% for GNC-TLS (ADAPT).",
+    "ko": "Geman-McClure loss와 GNC를 IRLS로 풀되 match를 4개로 나눠 따로 정합하는 solver입니다. Redwood 성공률이 62%로 GNC-TLS(ADAPT)의 43%보다 높습니다."
+  },
+  "abstract": "Point cloud registration is a critical problem in computer vision and robotics, especially in the field of navigation. Current methods often fail when faced with high outlier rates or take a long time to converge to a suitable solution. In this work, we introduce a novel algorithm for point cloud registration called SANDRO (Splitting strategy for point cloud Alignment using Non-convex anD Robust Optimization), which combines an Iteratively Reweighted Least Squares (IRLS) framework with a robust loss function with graduated non-convexity. This approach is further enhanced by a splitting strategy designed to handle high outlier rates and skewed distributions of outliers. SANDRO is capable of addressing important limitations of existing methods, as in challenging scenarios where the presence of high outlier rates and point cloud symmetries significantly hinder convergence. SANDRO achieves superior performance in terms of success rate when compared to the state-of-the-art methods, demonstrating a 20% improvement from the current state of the art when tested on the Redwood real dataset and 60% improvement when tested on synthetic data.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

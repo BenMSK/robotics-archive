@@ -1,0 +1,35 @@
+{
+  "id": "grace-diffusion-mppi",
+  "title": "GRACE: Gradient-Free Robot Action Generation via Combined Diffusion-MPPI Posterior Mean Estimation",
+  "authors": [
+    "Leesai Park",
+    "Jiho Hong",
+    "Sanghyun Kim"
+  ],
+  "venue": "RA-L 2026",
+  "year": 2026,
+  "track": "2026",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Diffusion",
+    "SamplingBased",
+    "MotionPlanning",
+    "Manipulation",
+    "ImitationLearning"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2607.21661",
+    "pdf": "https://arxiv.org/pdf/2607.21661",
+    "code": "https://rcilab.khu.ac.kr/grace/",
+    "project": "https://rcilab.khu.ac.kr/grace/",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Steers a pretrained diffusion policy around unseen obstacles with one MPPI-weighted average per denoising step, no cost gradients: 43/45 on a real arm vs 17/45.",
+    "ko": "학습된 diffusion policy를 denoising step마다 MPPI 가중 평균 한 번으로 보정해, cost의 gradient 없이 처음 보는 장애물을 피합니다. 실제 로봇 팔 43/45 성공(보정 없으면 17/45)."
+  },
+  "abstract": "Diffusion policies generate multimodal robot action sequences from demonstrations, but steering them toward deployment-time constraints typically relies on differentiable guidance costs. This excludes many practical safety constraints, such as binary collision checks, joint limits, and black-box rollout costs that are nondifferentiable. We propose Gradient-free Robot Action generation via Combined diffusion-MPPI posterior mean Estimation (GRACE), which guides a pretrained diffusion policy with Model Predictive Path Integral (MPPI) control using only forward cost evaluations. Building on the common score-ascent structure of diffusion and MPPI, GRACE constructs a cost-conditioned guidance posterior at each reverse step and estimates its mean with a single MPPI update centered at the diffusion reverse mean. For differentiable costs, GRACE recovers conventional gradient guidance under a first-order, matched-covariance approximation. GRACE attains higher success rates than diffusion-based and sampling-based baselines in simulation. On a real 7-DoF manipulator, GRACE achieves 43/45 successes without obstacle collisions, compared with 17/45 for the unguided prior. Code and experiment videos are available at https://rcilab.khu.ac.kr/grace/.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "superloc",
+  "title": "SuperLoc: The Key to Robust LiDAR-Inertial Localization Lies in Predicting Alignment Risks",
+  "authors": [
+    "Shibo Zhao",
+    "Honghao Zhu",
+    "Yuanjun Gao",
+    "Beomsoo Kim",
+    "Yuheng Qiu",
+    "Aaron M. Johnson",
+    "Sebastian Scherer"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "LiDAR",
+    "Degeneracy",
+    "RobustSLAM",
+    "Uncertainty",
+    "FactorGraph"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2412.02901",
+    "pdf": "https://arxiv.org/pdf/2412.02901",
+    "code": "",
+    "project": "https://superodometry.com/superloc",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Map-based LiDAR-inertial localization that predicts degenerate directions from point normals before ICP and adds a second odometry only in those directions.",
+    "ko": "ICP를 풀기 전에 point와 법선만으로 degeneracy 방향을 예측하고, 그 방향에만 다른 odometry를 섞어 주는 지도 기반 LiDAR-inertial localization입니다."
+  },
+  "abstract": "Map-based LiDAR localization, while widely used in autonomous systems, faces significant challenges in degraded environments due to the lack of distinct geometric features. This paper introduces SuperLoc, a robust LiDAR localization package that addresses key limitations in existing methods. SuperLoc features a novel predictive alignment risk assessment technique, enabling early detection and mitigation of potential failures before optimization. This approach significantly improves performance in challenging scenarios such as corridors, tunnels, and caves. Unlike existing degeneracy mitigation algorithms that rely on post-optimization analysis and heuristic thresholds, SuperLoc evaluates the localizability of raw sensor measurements. Experimental results demonstrate significant performance improvements over state-of-the-art methods across various degraded environments. Our approach achieves a 54% increase in accuracy and exhibits better robustness. To facilitate further research, we release our implementation along with datasets from eight challenging scenarios.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

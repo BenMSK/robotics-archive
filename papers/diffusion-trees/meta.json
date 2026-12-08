@@ -1,0 +1,36 @@
+{
+  "id": "diffusion-trees",
+  "title": "Train-Once Plan-Anywhere Kinodynamic Motion Planning via Diffusion Trees",
+  "authors": [
+    "Yaniv Hassidof",
+    "Tom Jurgenson",
+    "Kiril Solovey"
+  ],
+  "venue": "CoRL 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "MotionPlanning",
+    "SamplingBased",
+    "LearnedSampling",
+    "Diffusion",
+    "FlowMatching",
+    "Nonholonomic"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2508.21001",
+    "pdf": "https://arxiv.org/pdf/2508.21001",
+    "code": "",
+    "project": "https://sites.google.com/view/ditree",
+    "official": ""
+  },
+  "tldr": {
+    "en": "DiTree uses a one-step flow-matching policy as RRT's action sampler: trained on one maze, 73% success on 15 unseen car scenarios vs 45-47% for RRT, SST and DP.",
+    "ko": "One-step flow matching policy를 RRT의 action sampler로 넣은 DiTree. 미로 하나로 학습해 처음 보는 차량 시나리오 15개에서 성공률 73% (RRT, SST, DP는 45-47%)."
+  },
+  "abstract": "Kinodynamic motion planning is concerned with computing collision-free trajectories while abiding by the robot's dynamic constraints. This critical problem is often tackled using sampling-based planners (SBPs) that explore the robot's high-dimensional state space by constructing a search tree via action propagations. Although SBPs can offer global guarantees on completeness and solution quality, their performance is often hindered by slow exploration due to uninformed action sampling. Learning-based approaches can yield significantly faster runtimes, yet they fail to generalize to out-of-distribution (OOD) scenarios and lack critical guarantees, e.g., safety, thus limiting their deployment on physical robots. We present Diffusion Tree (DiTree): a provably-generalizable framework leveraging diffusion policies (DPs) as informed samplers to efficiently guide state-space search within SBPs. DiTree combines DP's ability to model complex distributions of expert trajectories, conditioned on local observations, with the completeness of SBPs to yield provably-safe solutions within a few action propagation iterations for complex dynamical systems. We demonstrate DiTree's power with an implementation combining the popular RRT planner with a DP action sampler trained on a single environment. In comprehensive evaluations on OOD scenarios, DiTree achieves on average a 30% higher success rate compared to standalone DP or SBPs, on both a dynamic car and Mujoco's ant robot settings (for the latter, SBPs fail completely). Beyond simulation, real-world car experiments confirm DiTree's applicability, demonstrating superior trajectory quality and robustness even under severe sim-to-real gaps.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

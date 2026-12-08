@@ -1,0 +1,32 @@
+{
+  "id": "inconsistent-world-models",
+  "title": "Kinodynamic Motion Planning for Mobile Robot Navigation across Inconsistent World Models",
+  "authors": [
+    "Eric R. Damm",
+    "Thomas M. Howard"
+  ],
+  "venue": "RSS 2025 Workshop",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "MotionPlanning",
+    "Uncertainty",
+    "Safety"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2509.26339",
+    "pdf": "https://arxiv.org/pdf/2509.26339",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Lattice search over the last 2–3 cost maps prices in the detour if a vanished obstacle is real; path duration is 19% below avoid-everything planning, in 0.29 s.",
+    "ko": "최근 cost map 2–3장을 함께 보고, 사라진 장애물이 진짜일 때의 우회 비용을 반영해 탐색합니다. 전부 피하는 방식보다 path duration이 19% 짧고 계획에 0.29초가 걸립니다."
+  },
+  "abstract": "Mobile ground robots lacking prior knowledge of an environment must rely on sensor data to develop a model of their surroundings. In these scenarios, consistent identification of obstacles and terrain features can be difficult due to noise and algorithmic shortcomings, which can make it difficult for motion planning systems to generate safe motions. One particular difficulty to overcome is when regions of the cost map switch between being marked as obstacles and free space through successive planning cycles. One potential solution to this, which we refer to as Valid in Every Hypothesis (VEH), is for the planning system to plan motions that are guaranteed to be safe through a history of world models. Another approach is to track a history of world models, and adjust node costs according to the potential penalty of needing to reroute around previously hazardous areas. This work discusses three major iterations on this idea. The first iteration, called Per-Edge Hypothesis (PEH), invokes a sub-search for every node expansion that crosses through a divergence point in the world models. The second and third iterations, called Goal-Edge Hypothesis (GEH) and Goal-Edge Graph Revision Hypothesis (GEGRH) respectively, defer the sub-search until after an edge expands into the goal region. GEGRH uses an additional step to revise the graph based on divergent nodes in each world. Initial results showed that, although PEH and GEH find more optimistic solutions than VEH, they are unable to generate solutions in less than one-second, which exceeds our requirements for field deployment. Analysis of results from a field experiment in an unstructured, off-road environment on a Clearpath Robotics Warthog Unmanned Ground Vehicle (UGV) indicate that GEGRH finds lower cost trajectories and has faster average planning times than VEH. Compared to single-hypothesis (SH) search, where only the latest world model is considered, GEGRH generates more conservative plans with a small increase in average planning time.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

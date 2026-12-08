@@ -1,0 +1,35 @@
+{
+  "id": "prix",
+  "title": "PRIX: Learning to Plan from Raw Pixels for End-to-End Autonomous Driving",
+  "authors": [
+    "Maciej Wozniak",
+    "Lianhang Liu",
+    "Yixi Cai",
+    "Patric Jensfelt"
+  ],
+  "venue": "RA-L 2026",
+  "year": 2026,
+  "track": "2026",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "EndToEndDriving",
+    "AutonomousDriving",
+    "Diffusion",
+    "ImitationLearning"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2507.17596",
+    "pdf": "https://arxiv.org/pdf/2507.17596",
+    "code": "",
+    "project": "https://maxiuw.github.io/prix",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Camera-only end-to-end planner with no LiDAR or BEV projection: ResNet-34 + shared self-attention (CaRT) + 2-step diffusion head. NavSim-v1 PDMS 87.8 at 57 FPS.",
+    "ko": "LiDAR와 BEV 변환 없이 카메라만 쓰는 end-to-end planner입니다. ResNet-34 + 공유 self-attention(CaRT) + 2-step diffusion head로 NavSim-v1 PDMS 87.8, 57 FPS를 냅니다."
+  },
+  "abstract": "While end-to-end autonomous driving models show promising results, their practical deployment is often hindered by large model sizes, a reliance on expensive LiDAR sensors and computationally intensive BEV feature representations. This limits their scalability, especially for mass-market vehicles equipped only with cameras. To address these challenges, we propose PRIX (Plan from Raw pIXels). Our novel and efficient end-to-end driving architecture operates using only camera data, without explicit BEV representation and forgoing the need for LiDAR. PRIX leverages a visual feature extractor coupled with a generative planning head to predict safe trajectories from raw pixel inputs directly. A core component of our architecture is the Context-aware Recalibration Transformer (CaRT), a novel module designed to effectively enhance multi-level visual features for more robust planning. PRIX achieves SOTA performance on the NavSim-v2 and nuScenes datasets. On NavSim-v1, it also outperforms the majority of multimodal planners and other camera-only approaches on most metrics. Critically, PRIX is significantly more efficient on NavSim-v1, boasting faster inference speeds and a smaller model size. This combination of performance and efficiency makes it a practical solution for real-world deployment. Our work is open-source and the code will be available upon publication. Check our project website for more https://maxiuw.github.io/prix.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "odometry-for-driving",
+  "title": "Do We Still Need to Work on Odometry for Autonomous Driving?",
+  "authors": [
+    "Cedric Le Gentil",
+    "Daniil Lisus",
+    "Timothy D. Barfoot"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "WheelOdometry",
+    "Radar",
+    "LiDAR",
+    "AutonomousDriving",
+    "Benchmark"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2505.04438",
+    "pdf": "https://arxiv.org/pdf/2505.04438",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Plain wheel-encoder + yaw-gyro odometry tops the Boreas leaderboard (0.20% drift) in under 1 ms per frame; radar and lidar win only when the car really slips.",
+    "ko": "휠 엔코더와 yaw gyro만 적분한 단순한 odometry가 Boreas leaderboard 1위(0.20% drift)입니다. 1 ms 안에 돌고, 차가 실제로 미끄러질 때만 radar와 LiDAR에 밀립니다."
+  },
+  "abstract": "Over the past decades, a tremendous amount of work has addressed the topic of ego-motion estimation of moving platforms based on various proprioceptive and exteroceptive sensors. At the cost of ever-increasing computational load and sensor complexity, odometry algorithms have reached impressive levels of accuracy with minimal drift in various conditions. In this paper, we question the need for more research on odometry for autonomous driving by assessing the accuracy of one of the simplest algorithms: the direct integration of wheel encoder data and yaw rate measurements from a gyroscope. We denote this algorithm as Odometer-Gyroscope (OG) odometry. This work shows that OG odometry can outperform current state-of-the-art radar-inertial SE(2) odometry for a fraction of the computational cost in most scenarios. For example, the OG odometry is on top of the Boreas leaderboard with a relative translation error of 0.20%, while the second-best method displays an error of 0.26%. Lidar-inertial approaches can provide more accurate estimates, but the computational load is three orders of magnitude higher than the OG odometry. To further the analysis, we have pushed the limits of the OG odometry by purposely violating its fundamental no-slip assumption using data collected during a heavy snowstorm with different driving behaviours. Our conclusion shows that a significant amount of slippage is required to result in non-satisfactory pose estimates from the OG odometry.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

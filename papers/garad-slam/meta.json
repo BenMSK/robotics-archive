@@ -1,0 +1,37 @@
+{
+  "id": "garad-slam",
+  "title": "GARAD-SLAM: 3D GAussian splatting for Real-time Anti Dynamic SLAM",
+  "authors": [
+    "Mingrui Li",
+    "Weijian Chen",
+    "Na Cheng",
+    "Jingyuan Xu",
+    "Dong Li",
+    "Hongyu Wang"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "GaussianSplatting",
+    "DynamicSLAM",
+    "VisualSLAM",
+    "RobustSLAM"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2502.03228",
+    "pdf": "https://arxiv.org/pdf/2502.03228",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "RGB-D Gaussian-splatting SLAM that labels dynamic Gaussians with a CRF, rechecks them with optical flow and fades them out; ATE 1.9 cm on TUM walking sequences.",
+    "ko": "CRF로 dynamic Gaussian을 가려내고 optical flow로 재검증한 뒤 서서히 지우는 RGB-D Gaussian splatting SLAM입니다. TUM walking sequence 평균 ATE는 1.9 cm입니다."
+  },
+  "abstract": "The 3D Gaussian Splatting (3DGS)-based SLAM system has garnered widespread attention due to its excellent performance in real-time high-fidelity rendering. However, in real-world environments with dynamic objects, existing 3DGS-based SLAM systems often face mapping errors and tracking drift issues. To address these problems, we propose GARAD-SLAM, a real-time 3DGS-based SLAM system tailored for dynamic scenes. In terms of tracking, unlike traditional methods, we directly perform dynamic segmentation on Gaussians and map them back to the front-end to obtain dynamic point labels through a Gaussian pyramid network, achieving precise dynamic removal and robust tracking. For mapping, we impose rendering penalties on dynamically labeled Gaussians, which are updated through the network, to avoid irreversible erroneous removal caused by simple pruning. Our results on real-world datasets demonstrate that our method is competitive in tracking compared to baseline methods, generating fewer artifacts and higher-quality reconstructions in rendering.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

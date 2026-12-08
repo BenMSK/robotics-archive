@@ -1,0 +1,41 @@
+{
+  "id": "slamspoof",
+  "title": "SLAMSpoof: Practical LiDAR Spoofing Attacks on Localization Systems Guided by Scan Matching Vulnerability Analysis",
+  "authors": [
+    "Rokuto Nagata",
+    "Kenji Koide",
+    "Yuki Hayakawa",
+    "Ryo Suzuki",
+    "Kazuma Ikeda",
+    "Ozora Sako",
+    "Qi Alfred Chen",
+    "Takami Sato",
+    "Kentaro Yoshioka"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "LiDAR",
+    "RobustSLAM",
+    "Degeneracy",
+    "Safety",
+    "AutonomousDriving"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2502.13641",
+    "pdf": "https://arxiv.org/pdf/2502.13641",
+    "code": "https://github.com/Keio-CSG/slamspoof",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Scores where on a route LiDAR localization is easiest to spoof, from the scan-matching Hessian; a roadside laser then pushes three SLAM methods off by 4.2 m+.",
+    "ko": "Scan matching Hessian으로 경로에서 LiDAR localization이 가장 쉽게 속는 지점을 점수화하고, 길가 레이저로 SLAM 세 종류를 4.2 m 넘게 밀어냅니다."
+  },
+  "abstract": "Accurate localization is essential for enabling modern full self-driving services. These services heavily rely on map-based traffic information to reduce uncertainties in recognizing lane shapes, traffic light locations, and traffic signs. Achieving this level of reliance on map information requires centimeter-level localization accuracy, which is currently only achievable with LiDAR sensors. However, LiDAR is known to be vulnerable to spoofing attacks that emit malicious lasers against LiDAR to overwrite its measurements. Once localization is compromised, the attack could lead the victim off roads or make them ignore traffic lights. Motivated by these serious safety implications, we design SLAMSpoof, the first practical LiDAR spoofing attack on localization systems for self-driving to assess the actual attack significance on autonomous vehicles. SLAMSpoof can effectively find the effective attack location based on our scan matching vulnerability score (SMVS), a point-wise metric representing the potential vulnerability to spoofing attacks. To evaluate the effectiveness of the attack, we conduct real-world experiments on ground vehicles and confirm its high capability in real-world scenarios, inducing position errors of $\\geq$4.2 meters (more than typical lane width) for all 3 popular LiDAR-based localization algorithms. We finally discuss the potential countermeasures of this attack. Code is available at https://github.com/Keio-CSG/slamspoof",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

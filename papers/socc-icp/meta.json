@@ -1,0 +1,34 @@
+{
+  "id": "socc-icp",
+  "title": "SOCC-ICP: Semantics-Assisted Odometry based on Occupancy Grids and ICP",
+  "authors": [
+    "Johannes Scherer",
+    "Sebastian Hirt",
+    "Henri Meeß"
+  ],
+  "venue": "RA-L 2026",
+  "year": 2026,
+  "track": "2026",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "LiDAR",
+    "RobustSLAM",
+    "DynamicSLAM",
+    "Degeneracy"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2605.15074",
+    "pdf": "https://arxiv.org/pdf/2605.15074",
+    "code": "https://github.com/josch14/socc_icp",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "LiDAR odometry that runs ICP directly on a 3D semantic occupancy grid: 0.51% RTE on KITTI without semantics, 0.49% with, and rays erase moving objects.",
+    "ko": "3D semantic occupancy grid 위에서 바로 ICP를 돌리는 LiDAR odometry입니다. KITTI RTE는 semantic 없이 0.51%, 있으면 0.49%이고, ray가 지나간 voxel을 비워 움직이는 물체를 지웁니다."
+  },
+  "abstract": "Reliable pose estimation in previously unseen environments is a fundamental capability of autonomous systems. Existing LiDAR odometry methods typically employ point-, surfel-, or NDT-based map representations, which are distinct from the semantic occupancy grids commonly used for downstream tasks such as motion planning. We introduce SOCC-ICP, a semantics-assisted odometry framework that jointly performs Semantic OCCupancy grid mapping and LiDAR scan alignment. Each map voxel encodes geometric and semantic statistics, enabling adaptive point-to-point or point-to-plane ICP based on local planarity. Further, the occupancy grid naturally filters dynamic objects through raycasting-based free-space updates. Across diverse evaluation scenarios, SOCC-ICP achieves performance competitive with state-of-the-art LiDAR odometry and remains robust in geometrically degenerate environments, even in the absence of semantic cues. When semantic labels are available, integrating them into map construction, downsampling, and correspondence weighting yields further accuracy gains. By unifying odometry and semantic occupancy grid mapping within a single representation, SOCC-ICP eliminates redundant map structures and directly provides a map suitable for downstream robotic applications.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

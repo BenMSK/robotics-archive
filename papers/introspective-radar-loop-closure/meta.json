@@ -1,0 +1,38 @@
+{
+  "id": "introspective-radar-loop-closure",
+  "title": "Introspective Loop Closure for SLAM with 4D Imaging Radar",
+  "authors": [
+    "Maximilian Hilger",
+    "Vladimír Kubelka",
+    "Daniel Adolfsson",
+    "Ralf Becker",
+    "Henrik Andreasson",
+    "Achim J. Lilienthal"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Radar",
+    "PlaceRecognition",
+    "RobustSLAM",
+    "Degeneracy",
+    "Outliers"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2503.02383",
+    "pdf": "https://arxiv.org/pdf/2503.02383",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Loop closure for one narrow-FOV 4D radar: submaps, separate same- and opposite-direction search, and a classifier that vetoes bad loops. ATE 14.1 m to 2.5 m.",
+    "ko": "시야가 좁은 4D radar 한 대로 같은 방향과 반대 방향 loop closure를 따로 찾고, classifier로 잘못된 loop를 걸러 냅니다. Campus1의 ATE가 14.1 m에서 2.5 m로 줄어듭니다."
+  },
+  "abstract": "Simultaneous Localization and Mapping (SLAM) allows mobile robots to navigate without external positioning systems or pre-existing maps. Radar is emerging as a valuable sensing tool, especially in vision-obstructed environments, as it is less affected by particles than lidars or cameras. Modern 4D imaging radars provide three-dimensional geometric information and relative velocity measurements, but they bring challenges, such as a small field of view and sparse, noisy point clouds. Detecting loop closures in SLAM is critical for reducing trajectory drift and maintaining map accuracy. However, the directional nature of 4D radar data makes identifying loop closures, especially from reverse viewpoints, difficult due to limited scan overlap. This article explores using 4D radar for loop closure in SLAM, focusing on similar and opposing viewpoints. We generate submaps for a denser environment representation and use introspective measures to reject false detections in feature-degenerate environments. Our experiments show accurate loop closure detection in geometrically diverse settings for both similar and opposing viewpoints, improving trajectory estimation with up to 82 % improvement in ATE and rejecting false positives in self-similar environments.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

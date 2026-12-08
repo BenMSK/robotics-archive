@@ -1,0 +1,41 @@
+{
+  "id": "belief-one-step-diffusion",
+  "title": "Belief-Conditioned One-Step Diffusion: Real-Time Trajectory Planning with Just-Enough Sensing",
+  "authors": [
+    "Gokul Puthumanaillam",
+    "Aditya Penumarti",
+    "Manav Vora",
+    "Paulo Padrao",
+    "Jose Fuentes",
+    "Leonardo Bobadilla",
+    "Jane Shin",
+    "Melkior Ornik"
+  ],
+  "venue": "CoRL 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Diffusion",
+    "Uncertainty",
+    "MotionPlanning",
+    "ReinforcementLearning",
+    "POMDP",
+    "GNSS"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2508.12166",
+    "pdf": "https://arxiv.org/pdf/2508.12166",
+    "code": "https://github.com/bcod-diffusion/bcod",
+    "project": "https://bcod-diffusion.github.io",
+    "official": ""
+  },
+  "tldr": {
+    "en": "A one-step diffusion planner fed a pose-belief image returns a path and a localization-risk score; SAC uses it to switch sensors: 97.9% goals at 42% energy.",
+    "ko": "Pose belief 이미지를 받는 one-step diffusion planner가 path와 위치 추정 위험도를 함께 내고, SAC가 그 값으로 센서를 켜고 끕니다. 에너지 42%로 목표 도달률 97.9%입니다."
+  },
+  "abstract": "Robots equipped with rich sensor suites can localize reliably in partially-observable environments, but powering every sensor continuously is wasteful and often infeasible. Belief-space planners address this by propagating pose-belief covariance through analytic models and switching sensors heuristically–a brittle, runtime-expensive approach. Data-driven approaches–including diffusion models–learn multi-modal trajectories from demonstrations, but presuppose an accurate, always-on state estimate. We address the largely open problem: for a given task in a mapped environment, which minimal sensor subset must be active at each location to maintain state uncertainty just low enough to complete the task? Our key insight is that when a diffusion planner is explicitly conditioned on a pose-belief raster and a sensor mask, the spread of its denoising trajectories yields a calibrated, differentiable proxy for the expected localisation error. Building on this insight, we present Belief-Conditioned One-Step Diffusion (B-COD), the first planner that, in a 10 ms forward pass, returns a short-horizon trajectory, per-waypoint aleatoric variances, and a proxy for localisation error–eliminating external covariance rollouts. We show that this single proxy suffices for a soft-actor–critic to choose sensors online, optimising energy while bounding pose-covariance growth. We deploy B-COD in real-time marine trials on an unmanned surface vehicle and show that it reduces sensing energy consumption while matching the goal-reach performance of an always-on baseline. Project website: bcod-diffusion.github.io.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

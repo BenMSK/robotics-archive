@@ -1,0 +1,38 @@
+{
+  "id": "roman",
+  "title": "ROMAN: Open-Set Object Map Alignment for Robust View-Invariant Global Localization",
+  "authors": [
+    "Mason B. Peterson",
+    "Yixuan Jia",
+    "Yulun Tian",
+    "Annika Thomas",
+    "Jonathan P. How"
+  ],
+  "venue": "RSS 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "RobustSLAM",
+    "VisualSLAM",
+    "PlaceRecognition",
+    "FoundationModel",
+    "Outliers",
+    "MultiRobot"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2410.08262",
+    "pdf": "https://arxiv.org/pdf/2410.08262",
+    "code": "",
+    "project": "https://acl.mit.edu/roman",
+    "official": ""
+  },
+  "tldr": {
+    "en": "ROMAN relocalizes by aligning sparse FastSAM + CLIP object maps with gravity-aware graph matching, even from opposite views; 35% lower ATE on hard SLAM runs.",
+    "ko": "FastSAM + CLIP으로 만든 성긴 object 지도를 중력 방향까지 고려한 graph 매칭으로 정합해 반대 방향에서도 위치를 찾습니다. 어려운 SLAM 구간의 ATE가 35% 줄어듭니다."
+  },
+  "abstract": "Global localization is a fundamental capability required for long-term and drift-free robot navigation. However, current methods fail to relocalize when faced with significantly different viewpoints. We present ROMAN (Robust Object Map Alignment Anywhere), a global localization method capable of localizing in challenging and diverse environments by creating and aligning maps of open-set and view-invariant objects. ROMAN formulates and solves a registration problem between object submaps using a unified graph-theoretic global data association approach with a novel incorporation of a gravity direction prior and object shape and semantic similarity. This work's open-set object mapping and information-rich object association algorithm enables global localization, even in instances when maps are created from robots traveling in opposite directions. Through a set of challenging global localization experiments in indoor, urban, and unstructured/forested environments, we demonstrate that ROMAN achieves higher relative pose estimation accuracy than other image-based pose estimation methods or segment-based registration methods. Additionally, we evaluate ROMAN as a loop closure module in large-scale multi-robot SLAM and show a 35% improvement in trajectory estimation error compared to standard SLAM systems using visual features for loop closures. Code and videos can be found at https://acl.mit.edu/roman.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

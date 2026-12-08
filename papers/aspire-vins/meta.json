@@ -1,0 +1,34 @@
+{
+  "id": "aspire-vins",
+  "title": "ASPIRE-VINS: Adaptive Spline-based Visual-inertial Navigation System With Robust 3D Measurement Residuals",
+  "authors": [
+    "Kwangyik Jung",
+    "Eungchang Mason Lee",
+    "Taekjun Oh",
+    "Hyun Myung"
+  ],
+  "venue": "RA-L 2026",
+  "year": 2026,
+  "track": "2026",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "VIO",
+    "VisualSLAM",
+    "RobustSLAM"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2608.12840",
+    "pdf": "https://arxiv.org/pdf/2608.12840",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Continuous-time VIO that packs spline knots where motion is fast and uses a 3D point-to-ray visual residual; mean ATE 0.212 m vs 0.224 m for OKVIS-CT.",
+    "ko": "움직임이 빠른 구간에 spline knot을 촘촘히 두고 3D point-to-ray 잔차를 쓰는 continuous-time VIO입니다. 평균 ATE는 0.212 m로 OKVIS-CT의 0.224 m보다 낮습니다."
+  },
+  "abstract": "Visual-inertial navigation systems estimate six-degree-of-freedom motion by fusing visual and inertial data. Modern discrete-time methods with IMU preintegration provide strong accuracy and efficiency, but keyframe-based representations can be less flexible when residuals must be evaluated at arbitrary timestamps or when motion-dependent temporal resolution is needed. Continuous-time splines address this issue by representing the trajectory as a smooth temporal function, but uniformly spaced knots can under-represent rapid dynamics or over-parameterize static intervals. This letter proposes ASPIRE-VINS, a continuous-time VINS framework that combines adaptive knot placement (AKP), multi-resolution splines (MRS), and 3D measurement-space residuals (3D-MSR). AKP allocates knots according to local motion variation, MRS adds bounded local refinement in tangent space, and 3D-MSR provides bearing consistency by aligning transformed features with calibrated observation rays in 3D measurement space. Experiments show that ASPIRE-VINS achieves competitive or lower trajectory errors than the compared baselines, demonstrating the effectiveness of motion-adaptive continuous-time trajectory modeling under diverse motion and sensing conditions.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kinematic-icp",
+  "title": "Kinematic-ICP: Enhancing LiDAR Odometry with Kinematic Constraints for Wheeled Mobile Robots Moving on Planar Surfaces",
+  "authors": [
+    "Tiziano Guadagnino",
+    "Benedikt Mersch",
+    "Ignacio Vizzo",
+    "Saurabh Gupta",
+    "Meher V.R. Malladi",
+    "Luca Lobefaro",
+    "Guillaume Doisy",
+    "Cyrill Stachniss"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "LiDAR",
+    "WheelOdometry",
+    "Nonholonomic",
+    "Degeneracy",
+    "RobustSLAM"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2410.10277",
+    "pdf": "https://arxiv.org/pdf/2410.10277",
+    "code": "https://github.com/PRBonn/kinematic-icp",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "ICP that corrects wheel odometry using only moves a unicycle can make (forward, yaw) and tunes its own trust in the wheels; best RPE on all 7 test sequences.",
+    "ko": "Wheel odometry를 unicycle이 할 수 있는 움직임(전진, yaw)으로만 보정하고 바퀴를 얼마나 믿을지 스스로 정하는 ICP입니다. 7개 sequence 모두에서 RPE가 가장 낮습니다."
+  },
+  "abstract": "LiDAR odometry is essential for many robotics applications, including 3D mapping, navigation, and simultaneous localization and mapping. LiDAR odometry systems are usually based on some form of point cloud registration to compute the ego-motion of a mobile robot. Yet, few of today's LiDAR odometry systems consider domain-specific knowledge or the kinematic model of the mobile platform during the point cloud alignment. In this paper, we present Kinematic-ICP, a LiDAR odometry system that focuses on wheeled mobile robots equipped with a 3D LiDAR and moving on a planar surface, which is a common assumption for warehouses, offices, hospitals, etc. Our approach introduces kinematic constraints within the optimization of a traditional point-to-point iterative closest point scheme. In this way, the resulting motion follows the kinematic constraints of the platform, effectively exploiting the robot's wheel odometry and the 3D LiDAR observations. We dynamically adjust the influence of LiDAR measurements and wheel odometry in our optimization scheme, allowing the system to handle degenerate scenarios such as feature-poor corridors. We evaluate our approach on robots operating in large-scale warehouse environments, but also outdoors. The experiments show that our approach achieves top performances and is more accurate than wheel odometry and common LiDAR odometry systems. Kinematic-ICP has been recently deployed in the Dexory fleet of robots operating in warehouses worldwide at their customers' sites, showing that our method can run in the real world alongside a complete navigation stack.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

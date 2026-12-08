@@ -1,0 +1,39 @@
+{
+  "id": "presto",
+  "title": "PRESTO: Fast Motion Planning Using Diffusion Models Based on Key-Configuration Environment Representation",
+  "authors": [
+    "Mingyo Seo",
+    "Yoonyoung Cho",
+    "Yoonchang Sung",
+    "Peter Stone",
+    "Yuke Zhu",
+    "Beomjoon Kim"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "MotionPlanning",
+    "Diffusion",
+    "TrajectoryOptimization",
+    "LearnedSampling",
+    "Manipulation",
+    "GPU"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2409.16012",
+    "pdf": "https://arxiv.org/pdf/2409.16012",
+    "code": "",
+    "project": "https://kiwi-sherbet.github.io/PRESTO",
+    "official": ""
+  },
+  "tldr": {
+    "en": "A diffusion model conditioned on collision bits at 1,025 key configurations seeds TrajOpt: 90.6% success in 1 s on cluttered shelves vs 46.7% for Bi-RRT.",
+    "ko": "Key configuration 1,025개의 충돌 여부를 조건으로 받는 diffusion model이 TrajOpt의 초기 해를 만듭니다. 복잡한 선반에서 1초 안에 성공률 90.6%, Bi-RRT는 46.7%입니다."
+  },
+  "abstract": "We introduce a learning-guided motion planning framework that generates seed trajectories using a diffusion model for trajectory optimization. Given a workspace, our method approximates the configuration space (C-space) obstacles through an environment representation consisting of a sparse set of task-related key configurations, which is then used as a conditioning input to the diffusion model. The diffusion model integrates regularization terms that encourage smooth, collision-free trajectories during training, and trajectory optimization refines the generated seed trajectories to correct any colliding segments. Our experimental results demonstrate that high-quality trajectory priors, learned through our C-space-grounded diffusion model, enable the efficient generation of collision-free trajectories in narrow-passage environments, outperforming previous learning- and planning-based baselines. Videos and additional materials can be found on the project page: https://kiwi-sherbet.github.io/PRESTO.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "certified-mapping-drift",
+  "title": "Certifiably-Correct Mapping for Safe Navigation Despite Odometry Drift",
+  "authors": [
+    "Devansh R. Agrawal",
+    "Taekyung Kim",
+    "Rajiv Govindjee",
+    "Trushant Adeshara",
+    "Jiangbo Yu",
+    "Anurekha Ravikumar",
+    "Dimitra Panagou"
+  ],
+  "venue": "RSS 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Safety",
+    "Certifiable",
+    "Uncertainty",
+    "VIO"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2504.18713",
+    "pdf": "https://arxiv.org/pdf/2504.18713",
+    "code": "https://github.com/dasc-lab/certifiably-correct-mapping",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Shrink the map's free space every frame by the odometry uncertainty, so what stays marked free is provably free; a rover stops 15 cm short instead of crashing.",
+    "ko": "매 프레임 odometry 불확실성만큼 지도의 free space를 줄여, 남은 영역은 실제로 비어 있음을 보장합니다. Rover가 충돌하지 않고 15 cm 앞에서 멈춥니다."
+  },
+  "abstract": "Accurate perception, state estimation and mapping are essential for safe robotic navigation as planners and controllers rely on these components for safety-critical decisions. However, existing mapping approaches often assume perfect pose estimates, an unrealistic assumption that can lead to incorrect obstacle maps and therefore collisions. This paper introduces a framework for certifiably-correct mapping that ensures that the obstacle map correctly classifies obstacle-free regions despite the odometry drift in vision-based localization systems (VIO/SLAM). By deflating the safe region based on the incremental odometry error at each timestep, we ensure that the map remains accurate and reliable locally around the robot, even as the overall odometry error with respect to the inertial frame grows unbounded. Our contributions include two approaches to modify popular obstacle mapping paradigms, (I) Safe Flight Corridors, and (II) Signed Distance Fields. We formally prove the correctness of both methods, and describe how they integrate with existing planning and control modules. Simulations using the Replica dataset highlight the efficacy of our methods compared to state-of-the-art techniques. Real-world experiments with a robotic rover show that, while baseline methods result in collisions with previously mapped obstacles, the proposed framework enables the rover to safely stop before potential collisions.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

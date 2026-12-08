@@ -1,0 +1,35 @@
+{
+  "id": "adaptive-world-models",
+  "title": "Planning with Adaptive World Models for Autonomous Driving",
+  "authors": [
+    "Arun Balajee Vasudevan",
+    "Neehar Peri",
+    "Jeff Schneider",
+    "Deva Ramanan"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "AutonomousDriving",
+    "MotionPlanning",
+    "WorldModel",
+    "Prediction"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2406.10714",
+    "pdf": "https://arxiv.org/pdf/2406.10714",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "A nuPlan MPC planner predicts other cars' IDM parameters from 2 s of history and rolls them out as reactive agents; Test-14 Hard R-CLS 78.87 vs PDM-C 75.18.",
+    "ko": "주변 차의 IDM 파라미터를 최근 2초 이력으로 예측해 반응하는 agent로 시뮬레이션하는 nuPlan용 MPC planner입니다. Test-14 Hard R-CLS 78.87 (PDM-C 75.18)."
+  },
+  "abstract": "Motion planning is crucial for safe navigation in complex urban environments. Historically, motion planners (MPs) have been evaluated with procedurally-generated simulators like CARLA. However, such synthetic benchmarks do not capture real-world multi-agent interactions. nuPlan, a recently released MP benchmark, addresses this limitation by augmenting real-world driving logs with closed-loop simulation logic, effectively turning the fixed dataset into a reactive simulator. We analyze the characteristics of nuPlan's recorded logs and find that each city has its own unique driving behaviors, suggesting that robust planners must adapt to different environments. We learn to model such unique behaviors with BehaviorNet, a graph convolutional neural network (GCNN) that predicts reactive agent behaviors using features derived from recently-observed agent histories; intuitively, some aggressive agents may tailgate lead vehicles, while others may not. To model such phenomena, BehaviorNet predicts the parameters of an agent's motion controller rather than directly predicting its spacetime trajectory (as most forecasters do). Finally, we present AdaptiveDriver, a model-predictive control (MPC) based planner that unrolls different world models conditioned on BehaviorNet's predictions. Our extensive experiments demonstrate that AdaptiveDriver achieves state-of-the-art results on the nuPlan closed-loop planning benchmark, improving over prior work by 2% on Test-14 Hard R-CLS, and generalizes even when evaluated on never-before-seen cities.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

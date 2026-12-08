@@ -1,0 +1,36 @@
+{
+  "id": "energy-diffusion-planning",
+  "title": "Real-Time Adaptive Motion Planning via Point Cloud-Guided, Energy-Based Diffusion and Potential Fields",
+  "authors": [
+    "Wondmgezahu Teshome",
+    "Kian Behzad",
+    "Octavia Camps",
+    "Michael Everett",
+    "Milad Siami",
+    "Mario Sznaier"
+  ],
+  "venue": "RA-L 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Diffusion",
+    "MotionPlanning",
+    "ImitationLearning"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2507.09383",
+    "pdf": "https://arxiv.org/pdf/2507.09383",
+    "code": "",
+    "project": "https://github.com/wondmgezahu/RAMP",
+    "official": ""
+  },
+  "tldr": {
+    "en": "A point-cloud-conditioned energy diffusion planner with a potential-field push in the last denoising steps; it replans around a pursuer by re-noising its plan.",
+    "ko": "Point cloud를 조건으로 받는 energy 기반 diffusion planner에 마지막 denoising 단계의 potential field 보정을 더했고, 추격자가 다가오면 기존 plan에 noise를 조금 넣어 다시 다듬습니다."
+  },
+  "abstract": "Motivated by the problem of pursuit-evasion, we present a motion planning framework that combines energy-based diffusion models with artificial potential fields for robust real time trajectory generation in complex environments. Our approach processes obstacle information directly from point clouds, enabling efficient planning without requiring complete geometric representations. The framework employs classifier-free guidance training and integrates local potential fields during sampling to enhance obstacle avoidance. In dynamic scenarios, the system generates initial trajectories using the diffusion model and continuously refines them through potential field-based adaptation, demonstrating effective performance in pursuit-evasion scenarios with partial pursuer observability.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

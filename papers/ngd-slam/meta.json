@@ -1,0 +1,33 @@
+{
+  "id": "ngd-slam",
+  "title": "NGD-SLAM: Towards Real-Time Dynamic SLAM without GPU",
+  "authors": [
+    "Yuhao Zhang",
+    "Mihai Bujanca",
+    "Mikel Luján"
+  ],
+  "venue": "IROS 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "VisualSLAM",
+    "DynamicSLAM",
+    "RobustSLAM"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2405.07392",
+    "pdf": "https://arxiv.org/pdf/2405.07392",
+    "code": "https://github.com/yuhaozhang7/NGD-SLAM",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "CPU-only RGB-D dynamic SLAM: YOLO runs in a side thread, its last mask is carried forward by optical flow, and tracking hits 60 FPS at near-SOTA accuracy.",
+    "ko": "CPU만 쓰는 RGB-D dynamic SLAM입니다. YOLO는 별도 thread에서 돌리고 직전 mask를 optical flow로 현재 frame에 옮겨, SOTA에 가까운 정확도로 60 FPS tracking을 냅니다."
+  },
+  "abstract": "Many existing visual SLAM methods can achieve high localization accuracy in dynamic environments by leveraging deep learning to mask moving objects. However, these methods incur significant computational overhead as the camera tracking needs to wait for the deep neural network to generate mask at each frame, and they typically require GPUs for real-time operation, which restricts their practicality in real-world robotic applications. Therefore, this paper proposes a real-time dynamic SLAM system that runs exclusively on a CPU. Our approach incorporates a mask propagation mechanism that decouples camera tracking and deep learning-based masking for each frame. We also introduce a hybrid tracking strategy that integrates ORB features with optical flow methods, enhancing both robustness and efficiency by selectively allocating computational resources to input frames. Compared to previous methods, our system maintains high localization accuracy in dynamic environments while achieving a tracking frame rate of 60 FPS on a laptop CPU. These results demonstrate the feasibility of utilizing deep learning for dynamic SLAM without GPU support. Since most existing dynamic SLAM systems are not open-source, we make our code publicly available at: https://github.com/yuhaozhang7/NGD-SLAM",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

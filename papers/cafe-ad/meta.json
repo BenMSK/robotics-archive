@@ -1,0 +1,37 @@
+{
+  "id": "cafe-ad",
+  "title": "CAFE-AD: Cross-Scenario Adaptive Feature Enhancement for Trajectory Planning in Autonomous Driving",
+  "authors": [
+    "Junrui Zhang",
+    "Chenjie Wang",
+    "Jie Peng",
+    "Haoyu Li",
+    "Jianmin Ji",
+    "Yu Zhang",
+    "Yanyong Zhang"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "ImitationLearning",
+    "AutonomousDriving",
+    "MotionPlanning"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2504.06584",
+    "pdf": "https://arxiv.org/pdf/2504.06584",
+    "code": "https://github.com/AlniyatRui/CAFE-AD",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Attention-ranked token pruning plus cross-scenario feature mixing lift the PLUTO imitation planner from 75.35 to 78.16 reactive score on nuPlan Test14-Hard.",
+    "ko": "Attention 순위로 token을 pruning하고 scenario 간 feature를 섞는 두 모듈로, imitation planner PLUTO의 nuPlan Test14-Hard reactive 점수를 75.35에서 78.16으로 올립니다."
+  },
+  "abstract": "Imitation learning based planning tasks on the nuPlan dataset have gained great interest due to their potential to generate human-like driving behaviors. However, open-loop training on the nuPlan dataset tends to cause causal confusion during closed-loop testing, and the dataset also presents a long-tail distribution of scenarios. These issues introduce challenges for imitation learning. To tackle these problems, we introduce CAFE-AD, a Cross-Scenario Adaptive Feature Enhancement for Trajectory Planning in Autonomous Driving method, designed to enhance feature representation across various scenario types. We develop an adaptive feature pruning module that ranks feature importance to capture the most relevant information while reducing the interference of noisy information during training. Moreover, we propose a cross-scenario feature interpolation module that enhances scenario information to introduce diversity, enabling the network to alleviate over-fitting in dominant scenarios. We evaluate our method CAFE-AD, on the challenging public nuPlan Test14-Hard closed-loop simulation benchmark. The results demonstrate that CAFE-AD outperforms state-of-the-art methods including rule-based and hybrid planners, and exhibits the potential in mitigating the impact of long-tail distribution within the dataset. Additionally, we further validate its effectiveness in real-world environments. The code and models will be made available at https://github.com/AlniyatRui/CAFE-AD.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

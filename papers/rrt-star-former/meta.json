@@ -1,0 +1,34 @@
+{
+  "id": "rrt-star-former",
+  "title": "RRT*former: Environment-Aware Sampling-Based Motion Planning using Transformer",
+  "authors": [
+    "Mingyang Feng",
+    "Shaoyuan Li",
+    "Xiang Yin"
+  ],
+  "venue": "IROS 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "MotionPlanning",
+    "SamplingBased",
+    "LearnedSampling",
+    "ImitationLearning"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2511.15414",
+    "pdf": "https://arxiv.org/pdf/2511.15414",
+    "code": "https://github.com/fengmingyang666/RRTformer",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "A Transformer reads the map and the tree's past nodes and proposes RRT*'s next sample; mixed 50/50 with uniform, it finds a first 2D path with 72% fewer nodes.",
+    "ko": "Transformer가 지도와 tree의 지난 node들을 읽고 RRT*의 다음 sample을 제안합니다. Uniform sampling과 반반 섞으면 2D에서 첫 path를 node 72% 적게 찾습니다."
+  },
+  "abstract": "We investigate the sampling-based optimal path planning problem for robotics in complex and dynamic environments. Most existing sampling-based algorithms neglect environmental information or the information from previous samples. Yet, these pieces of information are highly informative, as leveraging them can provide better heuristics when sampling the next state. In this paper, we propose a novel sampling-based planning algorithm, called RRT*former, which integrates the standard RRT* algorithm with a Transformer network in a novel way. Specifically, the Transformer is used to extract features from the environment and leverage information from previous samples to better guide the sampling process. Our extensive experiments demonstrate that, compared to existing sampling-based approaches such as RRT*, Neural RRT*, and their variants, our algorithm achieves considerable improvements in both the optimality of the path and sampling efficiency. The code for our implementation is available on https://github.com/fengmingyang666/RRTformer.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

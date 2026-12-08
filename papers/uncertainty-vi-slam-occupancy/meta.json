@@ -1,0 +1,35 @@
+{
+  "id": "uncertainty-vi-slam-occupancy",
+  "title": "Uncertainty-Aware Visual-Inertial SLAM with Volumetric Occupancy Mapping",
+  "authors": [
+    "Jaehyung Jung",
+    "Simon Boche",
+    "Sebastián Barbas Laina",
+    "Stefan Leutenegger"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "VisualSLAM",
+    "VIO",
+    "Uncertainty",
+    "FactorGraph"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2409.12051",
+    "pdf": "https://arxiv.org/pdf/2409.12051",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Stereo-inertial SLAM that fuses stereo and multi-view network depth by learned uncertainty and uses it to weight occupancy submaps and map-alignment factors.",
+    "ko": "Stereo network와 MVS network의 depth를 학습한 uncertainty로 융합하고, 그 uncertainty로 occupancy submap 갱신과 지도 정합 factor의 가중치를 정하는 stereo-inertial SLAM입니다."
+  },
+  "abstract": "We propose visual-inertial simultaneous localization and mapping that tightly couples sparse reprojection errors, inertial measurement unit pre-integrals, and relative pose factors with dense volumetric occupancy mapping. Hereby depth predictions from a deep neural network are fused in a fully probabilistic manner. Specifically, our method is rigorously uncertainty-aware: first, we use depth and uncertainty predictions from a deep network not only from the robot's stereo rig, but we further probabilistically fuse motion stereo that provides depth information across a range of baselines, therefore drastically increasing mapping accuracy. Next, predicted and fused depth uncertainty propagates not only into occupancy probabilities but also into alignment factors between generated dense submaps that enter the probabilistic nonlinear least squares estimator. This submap representation offers globally consistent geometry at scale. Our method is thoroughly evaluated in two benchmark datasets, resulting in localization and mapping accuracy that exceeds the state of the art, while simultaneously offering volumetric occupancy directly usable for downstream robotic planning and control in real-time.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

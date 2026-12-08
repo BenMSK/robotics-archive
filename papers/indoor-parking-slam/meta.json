@@ -1,0 +1,37 @@
+{
+  "id": "indoor-parking-slam",
+  "title": "Towards Autonomous Indoor Parking: A Globally Consistent Semantic SLAM System and A Semantic Localization Subsystem",
+  "authors": [
+    "Yichen Sha",
+    "Siting Zhu",
+    "Hekui Guo",
+    "Zhong Wang",
+    "Hesheng Wang"
+  ],
+  "venue": "IROS 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Parking",
+    "VisualSLAM",
+    "FactorGraph",
+    "WheelOdometry",
+    "RobustSLAM"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2410.12169",
+    "pdf": "https://arxiv.org/pdf/2410.12169",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Garage SLAM with parking slots as factor-graph nodes tied by adjacency and a global direction. ATE 1.8-2.3 m over 379-438 m vs 4.3-6.4 m for Ground-Fusion.",
+    "ko": "주차 칸을 factor graph의 node로 두고 이웃 관계와 전역 방향으로 묶는 지하 주차장 SLAM입니다. 379–438 m 주행에서 ATE 1.8–2.3 m로, Ground-Fusion은 4.3–6.4 m입니다."
+  },
+  "abstract": "We propose a globally consistent semantic SLAM system (GCSLAM) and a semantic-fusion localization subsystem (SF-Loc), which achieves accurate semantic mapping and robust localization in complex parking lots. Visual cameras (front-view and surround-view), IMU, and wheel encoder form the input sensor configuration of our system. The first part of our work is GCSLAM. GCSLAM introduces a semantic-constrained factor graph for the optimization of poses and semantic map, which incorporates innovative error terms based on multi-sensor data and BEV (bird's-eye view) semantic information. Additionally, GCSLAM integrates a Global Slot Management module that stores and manages parking slot observations. SF-Loc is the second part of our work, which leverages the semantic map built by GCSLAM to conduct map-based localization. SF-Loc integrates registration results and odometry poses with a novel factor graph. Our system demonstrates superior performance over existing SLAM on two real-world datasets, showing excellent capabilities in robust global localization and precise semantic mapping.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

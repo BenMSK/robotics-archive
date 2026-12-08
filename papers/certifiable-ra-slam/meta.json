@@ -1,0 +1,36 @@
+{
+  "id": "certifiable-ra-slam",
+  "title": "Distributed Certifiably Correct Range-Aided SLAM",
+  "authors": [
+    "Alexander Thoms",
+    "Alan Papalia",
+    "Jared Velasquez",
+    "David M. Rosen",
+    "Sriram Narasimhan"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Certifiable",
+    "MultiRobot",
+    "RobustSLAM",
+    "FactorGraph"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2503.03192",
+    "pdf": "https://arxiv.org/pdf/2503.03192",
+    "code": "https://github.com/adthoms/dcora",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "DCORA lets robots solve range-aided SLAM without a server and still prove the result is globally optimal; its ATE stays within 0.04 m of centralized CORA.",
+    "ko": "DCORA는 중앙 서버 없이 여러 로봇이 range-aided SLAM을 풀고 그 해가 전역 최적임을 증명합니다. ATE는 중앙집중식 CORA와 0.04 m 이내로 같습니다."
+  },
+  "abstract": "Reliable simultaneous localization and mapping (SLAM) algorithms are necessary for safety-critical autonomous navigation. In the communication-constrained multi-agent setting, navigation systems increasingly use point-to-point range sensors as they afford measurements with low bandwidth requirements and known data association. The state estimation problem for these systems takes the form of range-aided (RA) SLAM. However, distributed algorithms for solving the RA-SLAM problem lack formal guarantees on the quality of the returned estimate. To this end, we present the first distributed algorithm for RA-SLAM that can efficiently recover certifiably globally optimal solutions. Our algorithm, distributed certifiably correct RA-SLAM (DCORA), achieves this via the Riemannian Staircase method, where computational procedures developed for distributed certifiably correct pose graph optimization are generalized to the RA-SLAM problem. We demonstrate DCORA's efficacy on real-world multi-agent datasets by achieving absolute trajectory errors comparable to those of a state-of-the-art centralized certifiably correct RA-SLAM algorithm. Additionally, we perform a parametric study on the structure of the RA-SLAM problem using synthetic data, revealing how common parameters affect DCORA's performance.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

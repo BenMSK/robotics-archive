@@ -1,0 +1,32 @@
+{
+  "id": "tspdiffuser",
+  "title": "TSPDiffuser: Diffusion Models as Learned Samplers for Traveling Salesperson Path Planning Problems",
+  "authors": [
+    "Ryo Yonetani"
+  ],
+  "venue": "ICRA 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "MotionPlanning",
+    "SamplingBased",
+    "LearnedSampling",
+    "Diffusion"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2406.02858",
+    "pdf": "https://arxiv.org/pdf/2406.02858",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "A diffusion model draws a few candidate tours; their points form a small roadmap for all-pairs costs and a TSP solve. SPL near 0.98, 2-4x faster than PRM.",
+    "ko": "Diffusion model이 그린 후보 순회 경로 몇 개를 작은 roadmap으로 엮어 모든 목적지 쌍의 비용과 TSP를 풉니다. SPL 약 0.98을 PRM보다 2-4배 빨리 얻습니다."
+  },
+  "abstract": "This paper presents TSPDiffuser, a novel data-driven path planner for traveling salesperson path planning problems (TSPPPs) in environments rich with obstacles. Given a set of destinations within obstacle maps, our objective is to efficiently find the shortest possible collision-free path that visits all the destinations. In TSPDiffuser, we train a diffusion model on a large collection of TSPPP instances and their respective solutions to generate plausible paths for unseen problem instances. The model can then be employed as a learned sampler to construct a roadmap that contains potential solutions with a small number of nodes and edges. This approach enables efficient and accurate estimation of travel costs between destinations, effectively addressing the primary computational challenge in solving TSPPPs. Experimental evaluations with diverse synthetic and real-world indoor/outdoor environments demonstrate the effectiveness of TSPDiffuser over existing methods in terms of the trade-off between solution quality and computational time requirements.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}

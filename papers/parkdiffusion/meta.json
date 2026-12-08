@@ -1,0 +1,36 @@
+{
+  "id": "parkdiffusion",
+  "title": "ParkDiffusion: Heterogeneous Multi-Agent Multi-Modal Trajectory Prediction for Automated Parking using Diffusion Models",
+  "authors": [
+    "Jiarong Wei",
+    "Niclas Vödisch",
+    "Anna Rehr",
+    "Christian Feist",
+    "Abhinav Valada"
+  ],
+  "venue": "IROS 2025",
+  "year": 2025,
+  "track": "2025",
+  "kind": "full",
+  "mine": false,
+  "tags": [
+    "Parking",
+    "Prediction",
+    "Diffusion",
+    "AutonomousDriving"
+  ],
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2505.00586",
+    "pdf": "https://arxiv.org/pdf/2505.00586",
+    "code": "",
+    "project": "",
+    "official": ""
+  },
+  "tldr": {
+    "en": "Predicts 6 possible 4 s futures for every car and pedestrian in a parking lot with a few-step diffusion model; 0.16 m minADE on DLP vs 0.41 m for QCNet.",
+    "ko": "주차장의 모든 차와 보행자마다 4초 뒤까지의 미래 6가지를 몇 step짜리 diffusion model로 예측합니다. DLP에서 minADE 0.16 m이고 QCNet은 0.41 m입니다."
+  },
+  "abstract": "Automated parking is a critical feature of Advanced Driver Assistance Systems (ADAS), where accurate trajectory prediction is essential to bridge perception and planning modules. Despite its significance, research in this domain remains relatively limited, with most existing studies concentrating on single-modal trajectory prediction of vehicles. In this work, we propose ParkDiffusion, a novel approach that predicts the trajectories of both vehicles and pedestrians in automated parking scenarios. ParkDiffusion employs diffusion models to capture the inherent uncertainty and multi-modality of future trajectories, incorporating several key innovations. First, we propose a dual map encoder that processes soft semantic cues and hard geometric constraints using a two-step cross-attention mechanism. Second, we introduce an adaptive agent type embedding module, which dynamically conditions the prediction process on the distinct characteristics of vehicles and pedestrians. Third, to ensure kinematic feasibility, our model outputs control signals that are subsequently used within a kinematic framework to generate physically feasible trajectories. We evaluate ParkDiffusion on the Dragon Lake Parking (DLP) dataset and the Intersections Drone (inD) dataset. Our work establishes a new baseline for heterogeneous trajectory prediction in parking scenarios, outperforming existing methods by a considerable margin.",
+  "abstract_ko": "",
+  "added": "2026-11-28"
+}
